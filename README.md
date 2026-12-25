@@ -4,7 +4,7 @@
 
 I clean data, build dashboards and write the recommendations that go with them. I'm studying for a BSc in Artificial Intelligence at Kafr El Sheikh University (class of 2027) and I'm open to data analyst internships and remote junior roles.
 
-**[See my portfolio](https://salmaelkady.github.io/salma-elkady-portfolio/)** · [LinkedIn](https://www.linkedin.com/in/salma-elkady-1885a32b6) · [salmametwally54@gmail.com](mailto:salmametwally54@gmail.com)
+**[See my portfolio](https://salmaelkady.github.io/salma-elkady-portfolio/)** · [CV (PDF)](https://salmaelkady.github.io/salma-elkady-portfolio/Salma_Elkady_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/salma-elkady-1885a32b6) · [salmametwally54@gmail.com](mailto:salmametwally54@gmail.com)
 
 ## Selected projects
 
